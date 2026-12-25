@@ -128,9 +128,9 @@
             <td>Performance of the Terms of Service (Art. 6(1)(b))</td>
           </tr>
           <tr>
-            <td>Members without a witch: Discord user ID, first day of your week (your arrival on the server), last reminder sent and its day</td>
-            <td>Remind you in a private message, on days 1, 3 and 6, to create your witch, then remove you from the server on day 7 if you have not; the team, VIPs and boosters are left out</td>
-            <td>Legitimate interest: a server without ghost accounts (Art. 6(1)(f))</td>
+            <td>Members without a witch: Discord user ID, first day of your week (your arrival on the server), day of the message sent</td>
+            <td>Write to you in private only once, the day after you arrive, to show you how to start; then remove you from the server after 7 days only if you have not accepted the rules; the team, VIPs and boosters are left out</td>
+            <td>Legitimate interest: helping newcomers, and a server where everyone has accepted the rules (Art. 6(1)(f))</td>
           </tr>
           <tr>
             <td>Shares in #vitrine: what you chose to show, date and message posted. Reactions under a share, even without a game account: Discord user ID, date, gold or item earned; gold waiting if you have no game account yet</td>
@@ -166,6 +166,11 @@
             <td>Date you last played, step of the first chapter and return after a message, all counted together</td>
             <td>Measure the activity of the game and find where it is hard to follow; the result only holds totals</td>
             <td>Legitimate interest: improving the game (Art. 6(1)(f))</td>
+          </tr>
+          <tr>
+            <td>Arrival journey, even without a game account: Discord user ID, day of arrival, origin of the invite link used (directory, flyer, godmother, other), days you accepted the rules, created your witch, received your wand, played on another day, then played after a week</td>
+            <td>Understand at which step newcomers stop, to improve the welcome</td>
+            <td>Legitimate interest: improving the welcome of the server (Art. 6(1)(f))</td>
           </tr>
           <tr>
             <td>Private messages, even without a game account: Discord user ID, date since which the bot's private messages no longer reach you, whether the button to let it write to you is still to be shown, date of the last update</td>
@@ -233,7 +238,7 @@
       <li>When you join and leave the server, the date you joined it and the creation date of your Discord account: to welcome newcomers, recognise referrals, not reward accounts that are too recent, keep evening proposals for Discord accounts older than 30 days and count the week of members without a witch.</li>
       <li>The time and ID of your latest messages, kept in memory for a few seconds to detect flooding. The bot does not read the content of your messages, except in the following case.</li>
       <li>When a member of the team warns you from one of your messages, an excerpt of that message (200 characters at most) is copied with the warning into the private moderation channel, on Discord.</li>
-      <li>When you write in #discussion or one of its threads, the bot sees that you wrote, not what you wrote: it counts it at most once every 10 minutes for the quest steps that ask for it. In the thread of the question of the day, it likewise sees that a member wrote there, not what she wrote, to pay her first answer and her lucky rolls. When someone without the beta role writes in the game channel, it reminds them to sign up.</li>
+      <li>When you write in #discussion or one of its threads, the bot sees that you wrote, not what you wrote: it counts it at most once every 10 minutes for the quest steps that ask for it. In the thread of the question of the day, it likewise sees that a member wrote there, not what she wrote, to pay her first answer and her lucky rolls.</li>
       <li>The answer you type to guess the secret answer of a question of the day: compared with the bot's, then forgotten. It is neither stored nor written to the technical logs; only the number of tries is kept.</li>
       <li>Your star sign, worked out from the day and month of your birthday when your profile is shown, never stored.</li>
       <li>During a themed evening, and only then, the list of members in the evening's voice channel, taken every 5 minutes to count their minutes. The bot does not look at other voice channels, never joins a voice channel and hears nothing that is said there.</li>
@@ -251,9 +256,10 @@
       <li><strong>Introduction to a volunteer godmother</strong>: 3 years later, like the referral.</li>
       <li><strong>Shares and reactions</strong>: 30 days. The gold waiting for a member without a game account is deleted when she leaves the server, and at the latest 1 year after her last reaction.</li>
       <li><strong>Bells</strong>: 30 days.</li>
-      <li><strong>Invite links</strong>: the link you came through is kept with the referral. The daily reading is not deleted automatically yet: an upcoming update of the bot will delete it after 90 days. Until then, it is deleted on request.</li>
+      <li><strong>Invite links</strong>: 90 days, for the daily reading as for the link you came through.</li>
       <li><strong>Welcoming newcomers</strong>: 3 years after the welcome card, then deleted. It is kept even if you delete your game account or leave the server, so that leaving and coming back gives no gold again.</li>
       <li><strong>Choice of the 🔔 Gazette and 💬 Question du jour roles</strong>: as long as you keep the role; deleted as soon as you remove it. If you leave the server, it is kept to give you the role back when you return, then deleted 3 years after you left.</li>
+      <li><strong>Arrival journey</strong>: 90 days, even if you leave the server, long enough to follow your return after a week and to gather enough arrivals to compare. After that, only monthly totals remain, without any ID. If you stop it, your days are erased at once; only your refusal is kept for 90 days, so that nothing more is recorded.</li>
       <li><strong>Members without a witch</strong>: deleted as soon as you leave the server, and at the next daily check once you create your witch or are no longer concerned.</li>
       <li><strong>Private messages</strong>: deleted when you leave the server, and at the latest 3 years after the last private message the bot tried to send you.</li>
       <li><strong>Birthday</strong>: until you remove it or leave the server. After a removal, only the date you had set it remains, for the rule of one date every 365 days; it is replaced by your next date, and deleted when you leave the server. The birthday is not tied to the game account: it remains if that account is deleted.</li>
@@ -269,7 +275,7 @@
       <li><strong>Access</strong>: only the data controller can access the database. Moderators see, on Discord, the sanctions they look up or apply, and receive the evening proposals in their channel (member who proposes, title, description, time).</li>
       <li><strong>Hosting of the bot and its database</strong>: a virtual private server rented from OVHcloud (OVH SAS, 2 rue Kellermann, 59100 Roubaix, France), located in the OVHcloud data centre in Singapore. This transfer outside the European Union is covered by the European Commission's standard contractual clauses included in OVHcloud's data processing agreement.</li>
       <li><strong>Backups</strong>: stored by OVHcloud in its Strasbourg data centre, in France.</li>
-      <li><strong>Discord</strong>: Discord sells the subscription and sends the purchase records to the bot. The bot's messages and replies also go through Discord, which processes them under <a href="https://discord.com/privacy">its own privacy policy</a>. The bot posts messages there that may mention you (welcome card, end of a chapter, birthday wish) or show what you choose to share, sends you private messages (reminders to members without a witch, comeback message, sabbat letter, reminders you turned on, month of the Cercle given or received, warnings and sanctions, news of your godchildren, decision on your evening proposal, gold earned as a hostess) and gives you roles (beta, VIP, rarity of your wand, 🔔 Gazette, 💬 Question du jour, 🎂 on your birthday). The Discord event of an evening and its souvenir card in #annonces name its hostess.</li>
+      <li><strong>Discord</strong>: Discord sells the subscription and sends the purchase records to the bot. The bot's messages and replies also go through Discord, which processes them under <a href="https://discord.com/privacy">its own privacy policy</a>. The bot posts messages there that may mention you (welcome card, end of a chapter, birthday wish) or show what you choose to share, sends you private messages (next-day message to members without a witch, comeback message, sabbat letter, reminders you turned on, month of the Cercle given or received, warnings and sanctions, news of your godchildren, decision on your evening proposal, gold earned as a hostess) and gives you roles (beta, VIP, rarity of your wand, 🔔 Gazette, 💬 Question du jour, 🎂 on your birthday). The Discord event of an evening and its souvenir card in #annonces name its hostess.</li>
     </ul>
 
     <h2>Your rights</h2>
@@ -282,6 +288,7 @@
 
     <h2>Your right to object</h2>
     <p>You may object at any time, on grounds relating to your particular situation, to each processing whose legal basis is legitimate interest in the table above: write to <a href="mailto:contact@danaedev.fr">contact@danaedev.fr</a> with your Discord name.</p>
+    <p>To stop the record of your arrival journey, use “Mon parcours d'arrivée” in <code>/parametres</code>, with or without a witch, or write to us. No reason is asked.</p>
     <p>To stop receiving the comeback message and the sabbat letters, simply say so by email, without giving a reason.</p>
 
     <h2>Minimum age</h2>
